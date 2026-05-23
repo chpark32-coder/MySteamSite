@@ -1,0 +1,87 @@
+
+@import url('https://googleapis.com');
+
+
+body {
+    background-image: url("Rizz.png");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #FFFFFF; 
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+ 
+
+
+
+.navbar {
+    border: 2px solid white;
+    border-radius: 50px;
+    margin: 20px auto;
+    width: 90%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6); 
+}
+.navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    padding: 20px;
+    text-transform: uppercase;
+}
+
+
+
+.content-box {
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 20px auto;
+    width: 85%;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.6;
+    font-size:15pt;
+    font-family: Times New Roman, Monotype Corsiva, sans-serif;
+}
+
+
+}
+
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+}
+th, td {
+    border: 1px solid #444;
+    padding: 12px;
+    font-size: 14px;
+}
+
+
+th { background-color: #ddd; }
+
+
+
+.playfair-display-<uniquifier> {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
